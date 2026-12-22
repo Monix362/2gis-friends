@@ -1,0 +1,15 @@
+{
+  "token": "YOUR_2GIS_ACCESS_TOKEN",
+  "live": false,
+  "graceSeconds": 60,
+  "maxLastSeenMinutes": 30,
+  "hideDays": 30,
+  "showOnReturn": true,
+  "returnDelaySeconds": 300,
+  "ignore": [],
+  "stateFile": "state.json",
+  "telegram": {
+    "botToken": "",
+    "chatId": ""
+  }
+}
